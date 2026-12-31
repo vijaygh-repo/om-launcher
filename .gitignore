@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager & Xcode build artifacts
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+
+# Packaged release app bundle
+dist/
+
+# Private keys & credentials (never commit)
+*.pem
+*.key
+*.p12
+*.pfx
